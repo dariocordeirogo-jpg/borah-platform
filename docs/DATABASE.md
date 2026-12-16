@@ -144,7 +144,7 @@ Resultado em 2026-11-06: **17/17 ok**.
 ## Usuários de teste
 
 Só no projeto de desenvolvimento: `e2e@livelance.test` (comprador), `e2e-comprador2@livelance.test` (comprador, teste de
-concorrência) `e2e-vendedor@livelance.test` (vendedor, "Loja E2E LIVELANCE") e `e2e-admin@livelance.test` (equipe, `admin_super`). Senha `Teste12345`.
+concorrência) `e2e-vendedor@livelance.test` (vendedor, "Loja E2E LIVELANCE") e `e2e-admin@livelance.test` (equipe, `admin_super`). Senha dos usuários de teste: fora do repositório (guardar em cofre de senhas; rotacionar se já foi compartilhada).
 Antes de produção, remover os quatro, a loja e os produtos de teste.
 
 Testes SQL: `supabase/tests/rls_fase1.sql` (17/17), `supabase/tests/market_fase2.sql` (21/21) `supabase/tests/leiloes_fase3.sql` (36/36) `supabase/tests/pay_fase4.sql` (47/47) `supabase/tests/afiliados_fase5.sql` (22/22) `supabase/tests/videos_fase6.sql` (19/19) `supabase/tests/live_fase7.sql` (30/30) `supabase/tests/admin_fase8.sql` (26/26) e `supabase/tests/ia_fase9.sql` (11/11).
